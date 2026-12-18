@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="288" viewBox="0 0 1440 288" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#081326"/><stop offset=".54" stop-color="#1b3860"/><stop offset="1" stop-color="#608caa"/>
+    </linearGradient>
+    <linearGradient id="veil">
+      <stop stop-color="#080f21"/><stop offset=".38" stop-color="#0b162b" stop-opacity=".96"/><stop offset=".81" stop-color="#0a142a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="planet" x1=".2" y1="0" x2=".8" y2=".9">
+      <stop stop-color="#fff5ce"/><stop offset=".46" stop-color="#84dfdc"/><stop offset="1" stop-color="#3460a0"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#67e5ee" stop-opacity=".47"/><stop offset="1" stop-color="#64b1fe" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="windows" width="46" height="36" patternUnits="userSpaceOnUse">
+      <rect width="46" height="36" fill="#10223f"/>
+      <path d="M3 9h6m4 0h4m9 0h4M7 25h5m8 0h7m9 0h4" stroke="#709fc2" stroke-width="4"/>
+      <path d="M35 9h6M2 32h6" stroke="#ffb57d" stroke-width="3"/>
+    </pattern>
+    <g id="tier">
+      <path d="M-34-4h68v38h-68z" fill="#311e30"/>
+      <path d="M-28 4h56v17h-56z" fill="#ffb278"/>
+      <path d="M-20 1v25M-11 1v25M0 1v25M11 1v25M20 1v25M-33 10h66" stroke="#732e35" stroke-width="3"/>
+      <path d="M-69-5Q-39-3 0-36 39-3 69-5L51 6Q0-3-51 6Z" fill="#0b1429"/>
+      <path d="M-65-5Q-39-3 0-36" stroke="#8db0bc" stroke-width="2"/>
+      <path d="M-45 5Q0-1 45 5" stroke="#ed7457" stroke-width="3"/>
+    </g>
+    <path id="star" d="M0-8 1.6-1.6 7 0 1.6 1.6 0 8-1.6 1.6-7 0-1.6-1.6Z" fill="#d0fffa"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1440v288H0z"/>
+  <circle cx="1104" cy="106" r="217" fill="url(#halo)"/>
+  <g fill="#e1faff">
+    <circle cx="785" cy="74" r="2"/><circle cx="882" cy="38" r="1.5"/><circle cx="848" cy="104" r="1.5"/>
+    <circle cx="1029" cy="32" r="2"/><circle cx="974" cy="98" r="2"/><circle cx="945" cy="65" r="1"/>
+    <circle cx="1274" cy="99" r="2"/><circle cx="1397" cy="72" r="1.5"/><circle cx="1361" cy="33" r="1.5"/>
+    <circle cx="740" cy="46" r="1.5"/><circle cx="812" cy="132" r="2"/><circle cx="1186" cy="148" r="1.5"/>
+  </g>
+  <use href="#star" x="933" y="46"/><use href="#star" x="1233" y="106"/><use href="#star" x="1391" y="123"/>
+  <g transform="translate(1104 106) rotate(-23)">
+    <ellipse rx="159" ry="17" stroke="#abdbf4" stroke-width="4"/>
+    <circle r="73" fill="url(#planet)"/>
+    <path d="M-72-9Q-41 0 69-22L72-10Q-38 10-72-9M-69 18Q0 30 71 9Q14 39-66 32Z" fill="#4a88ba" opacity=".55"/>
+    <path d="M-161 0C-161 24 161 24 161 0" stroke="#e4fff3" stroke-width="7"/>
+    <path d="M-183 0C-183 35 183 35 183 0" stroke="#81cacd" stroke-width="2"/>
+  </g>
+  <path d="M505 214 680 156 760 176 890 105 926 103 1100 193 1225 130 1440 192V288H505Z" fill="#305381"/>
+  <path d="m798 156 92-51 36-2 89 47-64-22 16 15-54-25-38 24 12-15Z" fill="#88b3ca"/>
+  <path d="m653 204 101-26 72 22 161-46 88 35 60-10 87 26 218-62v145H653Z" fill="#1e3960"/>
+  <path d="M635 212h65v-19h24v20h37v-9h42v-15h36v20h23v-30h55v39h41v-21h41v30h8v-39h32v31h50v-16h41v22h32v-29h63v27h215v65H635Z" fill="url(#windows)"/>
+  <g transform="translate(1286 102)">
+    <path d="M0-77V0" stroke="#0a142b" stroke-width="4"/>
+    <path d="M-5-60H5M-7-55H7M-8-50H8M-10-45h20" stroke="#e9b67d" stroke-width="2"/>
+    <use href="#tier"/><use href="#tier" transform="translate(0 42) scale(1.25)"/><use href="#tier" transform="translate(0 96) scale(1.56)"/>
+  </g>
+  <path d="M611 280 766 238 803 243 857 215 950 251 1029 229 1119 260 1210 239 1267 249 1395 190 1440 204V288H611Z" fill="#0b162a"/>
+  <path d="M0 0h1440v288H0z" fill="url(#veil)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M65 69h36" stroke="#91efd2" stroke-width="4"/>
+    <text x="118" y="76" font-size="21" font-weight="700" letter-spacing="5" fill="#91efd2">JAVASCRIPT  /  THREE.JS</text>
+    <text x="60" y="166" fill="#f3f6ff" font-size="79" font-weight="700" letter-spacing="-3">Antonio Margheriti</text>
+    <text x="65" y="225" font-size="34" fill="#bbcde2">I build games after hours.</text>
+  </g>
+</svg>

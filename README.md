@@ -1,0 +1,34 @@
+<img src="./after-hours.svg" width="100%" alt="Antonio Margheriti — I build games after hours with JavaScript and Three.js.">
+
+## Browser games
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Jade Duel](https://0xamargheriti.github.io/jade-duel/)
+
+[![A first-person katana duel on the rooftops of a Japanese city](./jade-duel.gif)](https://0xamargheriti.github.io/jade-duel/)
+
+Blink across rooftops, slip past patrols and fight your way through three dojos.
+
+`Stealth action` `In development`
+
+<a href="https://0xamargheriti.github.io/jade-duel/"><img src="./play.svg" width="146" alt="Play Jade Duel now"></a>
+
+</td>
+<td width="50%" valign="top">
+
+### [Pixelart Laboratory](https://0xamargheriti.github.io/pixelart-laboratory/)
+
+[![Glowing creatures in the world of Pixelart Laboratory](./pixelart-laboratory.gif)](https://0xamargheriti.github.io/pixelart-laboratory/)
+
+Watch the tanks come alive, then step through the airlock and explore an alien shore.
+
+`Exploration` `Prototype`
+
+<a href="https://0xamargheriti.github.io/pixelart-laboratory/"><img src="./play.svg" width="146" alt="Play Pixelart Laboratory now"></a>
+
+</td>
+</tr>
+</table>
