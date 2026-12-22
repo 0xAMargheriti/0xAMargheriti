@@ -31,4 +31,20 @@ Watch the tanks come alive, then step through the airlock and explore an alien s
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Avalanche Resort 2027](https://0xamargheriti.github.io/avalanche-resort-2027/)
+
+[![Ski jumping under the northern lights in Avalanche Resort 2027](./avalanche-resort-2027.gif)](https://0xamargheriti.github.io/avalanche-resort-2027/)
+
+Race downhill on skis or a snowboard. On the ski jump, read the wind, time your takeoff and stick the landing.
+
+`Winter sports` `Three.js` `Playable`
+
+<a href="https://0xamargheriti.github.io/avalanche-resort-2027/"><img src="./play.svg" width="146" alt="Play Avalanche Resort 2027 now"></a>
+
+</td>
+<td width="50%"></td>
+</tr>
 </table>
