@@ -45,6 +45,18 @@ Race downhill on skis or a snowboard. On the ski jump, read the wind, time your 
 <a href="https://0xamargheriti.github.io/avalanche-resort-2027/"><img src="./play.svg" width="146" alt="Play Avalanche Resort 2027 now"></a>
 
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+
+### [Splat Happens!](https://0xamargheriti.github.io/splat-happens/)
+
+[![A seagull unleashes Mega Dump over the boardwalk and a skateboarder wipes out](./splat-happens.gif)](https://0xamargheriti.github.io/splat-happens/)
+
+You've got 60 seconds to poop on the crowd. Dodge the lamps and collect B O N U S for ten more seconds of mayhem.
+
+`Arcade` `Three.js` `Playable prototype`
+
+<a href="https://0xamargheriti.github.io/splat-happens/"><img src="./play.svg" width="146" alt="Play Splat Happens! now"></a>
+
+</td>
 </tr>
 </table>
