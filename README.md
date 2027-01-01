@@ -59,4 +59,20 @@ You've got 60 seconds to poop on the crowd. Dodge the lamps and collect B O N U 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Spring Cup](https://0xamargheriti.github.io/spring-cup/)
+
+[![A steel ball slips past the orange keeper in a slow-motion goal replay](./spring-cup.gif)](https://0xamargheriti.github.io/spring-cup/)
+
+Flick a steel ball between spring-loaded footballers. Race a friend or the computer to five goals.
+
+`Table football` `Three.js` `Playable prototype`
+
+<a href="https://0xamargheriti.github.io/spring-cup/"><img src="./play.svg" width="146" alt="Play Spring Cup now"></a>
+
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
